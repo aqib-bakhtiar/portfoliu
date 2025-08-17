@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aqib Khattak — Portfolio</title>
+  <meta name="description" content="Portfolio of Aqib Khattak — projects, skills, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#" class="brand">Aqib<span>Khattak</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="menu">&#9776;</label>
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="accent">Aqib</span> — a Developer building useful products.</h1>
+        <p class="subtitle">I design and build clean, fast, and accessible apps and Websites. Below are a few projects I’ve worked on recently.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/neuroapp.png" alt="Neuro App logo" loading="lazy">
+          <div class="card-body">
+            <h3>Neuro App</h3>
+            <p>A minimal neuro-themed app concept with sleek branding and UI elements.</p>
+            <div class="tags"><span>Branding</span><span>UI</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/trackitapp.jpg" alt="TrackIt logo" loading="lazy">
+          <div class="card-body">
+            <h3>TrackIt</h3>
+            <p>Lightweight task/issue tracker focusing on clarity and speed.</p>
+            <div class="tags"><span>Frontend</span><span>UX</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/attendance app.jpg" alt="Attendance system logo" loading="lazy">
+          <div class="card-body">
+            <h3>Smart Attendance</h3>
+            <p>Attendance system tailored for schools and universities in Pakistan.</p>
+            <div class="tags"><span>Full‑Stack</span><span>Education</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/house.png" alt="Designing House logo" loading="lazy">
+          <div class="card-body">
+            <h3>House Designing</h3>
+            <p>Modern house designing concepts with a focus on comfort, style, and metropolitan living.</p>
+            <div class="tags"><span>Strategy</span><span>Design</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2 class="section-title">About</h2>
+      <p>I’m a developer with a focus on clean UI, performance, and maintainable code. I enjoy turning ideas into polished products. When I’m not coding, I’m refining design systems and exploring new tooling.</p>
+      <ul class="highlights">
+        <li>Responsive, accessible front‑ends</li>
+        <li>Modern CSS (Grid/Flex), semantic HTML</li>
+        <li>Reusable components & design systems</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section container contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <p>Have a project or role in mind? Let’s talk.</p>
+      <div class="cta">
+       <a class="btn primary" href="https://mail.google.com/mail/?view=cm&to=aqib.khattak48@gmail.com" target="_blank" rel="noopener">Email Me</a>
+        <a class="btn ghost" href="https://wa.me/03332067455" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Aqib Khattak. All rights reserved.</p>
+      <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
